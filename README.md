@@ -19,6 +19,10 @@ I needed something that was simple:
 
 It's also a possible building block for a future project of mine with similar functionality.
 
+The icon is taken from [here](https://fontawesome.com/icons/classic/solid/bell).
+
+The sound effects were created by me personally.
+
 ## ⚙️ Features
 
 - Alternates two intervals: **A** and **B** (default: 60 seconds each)
