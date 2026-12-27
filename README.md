@@ -46,8 +46,8 @@ The sound effects were created by me personally.
 
 ## 🛠 How to run
 
-1. Download `simpleTimer.exe`
-2. Put it in any folder and run
+1. Download [`.zip`](https://github.com/Shikei4/simple-timer/releases/download/1.0/simple-timer.zip)
+2. Put it in any folder and run .exe
 3. Add to startup (via `shell:startup` or registry)
 
 ## 🦾 Author
